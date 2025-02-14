@@ -1,4 +1,4 @@
-At start of growth season, $N_{r,x,m,p,z}$ has probability of molting $prM(r,x,m,p,z)$, which splits
+At the start of a growth season, $N_{r,x,m,p,z}$ has probability of molting $prM(r,x,m,p,z)$, which splits
 $N_{r,x,m,p,z}$ into molting ($mN_{r,x,m,p,z}$) and non-molting ($nN_{r,x,m,p,z}$) components, where 
 
 $$\begin{array}{ll}
