@@ -6,11 +6,11 @@ $$\begin{array}{ll}
    {nN_{r,x,m,p,z}=(1-prM(r,x,m,p,z)) \cdot N_{r,x,m,p,z}} &  \text{(non-molting)}
 \end{array}$$
 
-The non-molting component $nN_{r,x,m,p,z}$ should have $p \to max(p+1,p_{max})$ (i.e., post-molt (st)age is incremented, up to the accumulator (st)age):
+The non-molting component $nN_{r,x,m,p,z}$ should have $p \to min(p+1,p_{max})$ (i.e., post-molt (st)age is incremented, up to the accumulator (st)age):
 
 $$\begin{array}{l}
 nN_{r,x,m,p'=0,z}^+ = 0 \\
-nN_{r,x,m,p'=max(p+1,p_{max}),z}^+ = nN_{r,x,m,p,z}
+nN_{r,x,m,p'=min(p+1,p_{max}),z}^+ = nN_{r,x,m,p,z}
 \end{array}$$
 
 If a molt-to-maturity (e.g. $m=\text{ immature} \to \text{mature}$) is included in the model and it depends on pre-molt size, its probability, $prM2M(r,x,m \to m',p,z)$, should be applied now to molting animals to account for the change in maturity state
